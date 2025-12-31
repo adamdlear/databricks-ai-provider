@@ -4,8 +4,8 @@ import type {
 } from "@ai-sdk/provider";
 import { combineHeaders, postJsonToApi } from "@ai-sdk/provider-utils";
 import {
-  databricksResponseHandler,
   databricksFailedResponseHandler,
+  databricksResponseHandler,
 } from "./databricks-schema";
 import type { DatabricksServingEndpointInvocationRequest } from "./databricks-types";
 

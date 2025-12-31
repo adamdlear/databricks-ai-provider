@@ -1,7 +1,7 @@
 import {
-  ProviderV3,
   EmbeddingModelV3,
   LanguageModelV3,
+  ProviderV3,
 } from "@ai-sdk/provider";
 
 interface DatabricksProvider extends ProviderV3 {
@@ -43,7 +43,7 @@ export function createDatabricks(
   const createChatModel = (
     modelId: string,
     settings?: DatabricksProviderSettings,
-  ) => { };
+  ) => {};
 
   const provider = function (
     modelId: string,
